@@ -1,0 +1,24 @@
+/* Thème sombre Snapshoot — couleur principale jaune */
+:root {
+  --ion-color-primary: #FFD60A;
+  --ion-color-primary-rgb: 255, 214, 10;
+  --ion-color-primary-contrast: #000000;
+  --ion-color-primary-contrast-rgb: 0, 0, 0;
+  --ion-color-primary-shade: #e0bc09;
+  --ion-color-primary-tint: #ffda24;
+
+  --ion-background-color: #0d0d0d;
+  --ion-background-color-rgb: 13, 13, 13;
+
+  --ion-text-color: #ffffff;
+  --ion-text-color-rgb: 255, 255, 255;
+
+  --ion-card-background: #1a1a1a;
+  --ion-item-background: #1a1a1a;
+  --ion-toolbar-background: #111111;
+  --ion-tab-bar-background: #111111;
+  --ion-tab-bar-border-color: #222222;
+
+  --ion-color-medium: #888888;
+  --ion-color-medium-rgb: 136, 136, 136;
+}

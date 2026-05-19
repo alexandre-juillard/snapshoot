@@ -1,0 +1,102 @@
+.profile-content {
+  --background: #0d0d0d;
+}
+
+.profile-header-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px 24px;
+  gap: 12px;
+}
+
+.profile-avatar-wrap {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.profile-avatar-wrap ion-avatar {
+  width: 90px !important;
+  height: 90px !important;
+}
+
+.profile-avatar-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-username {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.profile-email {
+  font-size: 13px;
+  color: #666;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: #aaa;
+  text-align: center;
+  max-width: 280px;
+}
+
+.profile-edit-btn {
+  --background: #1a1a1a;
+  --color: #fff;
+  --border-radius: 20px;
+  font-size: 13px;
+  height: 34px;
+}
+
+.section-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #555;
+  padding: 14px 16px 8px;
+}
+
+.stories-mini-row {
+  display: flex;
+  overflow-x: auto;
+  gap: 4px;
+  padding: 0 16px 16px;
+  scrollbar-width: none;
+}
+
+.stories-mini-row::-webkit-scrollbar {
+  display: none;
+}
+
+.story-mini-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+  cursor: pointer;
+  border: 1px solid #2a2a2a;
+}
+
+.logout-btn {
+  --background: transparent;
+  --color: #ff4444;
+  --border-radius: 12px;
+  margin: 8px 16px;
+  border: 1px solid #ff4444;
+}
+
+/* Modal d'édition */
+.edit-input {
+  --background: #1a1a1a;
+  --color: #fff;
+  --placeholder-color: #555;
+  --padding-start: 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}

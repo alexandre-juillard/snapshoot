@@ -1,0 +1,170 @@
+.home-content {
+    --background: #0d0d0d;
+}
+
+.center-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.section-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #555;
+    margin: 16px 16px 10px;
+}
+
+.stories-row {
+    display: flex;
+    overflow-x: auto;
+    gap: 18px;
+    padding: 4px 16px 16px;
+    scrollbar-width: none;
+}
+
+.stories-row::-webkit-scrollbar {
+    display: none;
+}
+
+.story-bubble {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    min-width: 68px;
+    flex-shrink: 0;
+}
+
+.story-ring {
+    padding: 2px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #FFD60A 0%, #FF6B6B 100%);
+}
+
+.story-avatar {
+    width: 60px !important;
+    height: 60px !important;
+    border: 2px solid #0d0d0d;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.story-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-username {
+    font-size: 11px;
+    color: #ccc;
+    text-align: center;
+    max-width: 68px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.no-content {
+    text-align: center;
+    color: #444;
+    padding: 48px 24px;
+    font-size: 14px;
+}
+
+/* Badge GPS affiché en haut de la page */
+.gps-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 10px 16px 2px;
+    padding: 6px 12px;
+    background: #1a1a1a;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #FFD60A;
+    width: fit-content;
+}
+
+.gps-coords {
+    color: #555;
+    font-size: 11px;
+}
+
+/* Ring gris/pointillé quand l'utilisateur n'a pas encore de story */
+.story-ring-empty {
+    background: none !important;
+    border: 2px dashed #444;
+}
+
+.story-ring-empty .story-avatar {
+    border: none;
+}
+
+.story-picker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 280px;
+    background: #1a1a1a;
+    border-radius: 16px;
+    cursor: pointer;
+    color: #666;
+    border: 2px dashed #333;
+    margin: 0 16px;
+}
+
+/* Deux boutons côte à côte pour caméra et galerie */
+.story-picker-btns {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 8px 0;
+}
+
+.story-picker-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 16px 20px;
+    background: #1a1a1a;
+    border-radius: 16px;
+    cursor: pointer;
+    color: #ccc;
+    border: 1px solid #2a2a2a;
+}
+
+.story-picker-btn:active {
+    background: #222;
+}
+
+.story-picker-btn p {
+    margin: 8px 0 4px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.picker-hint {
+    font-size: 12px;
+    color: #555;
+}
+
+.story-picker-icon {
+    font-size: 48px;
+    margin-bottom: 12px;
+    color: #FFD60A;
+}
+
+.story-preview {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}

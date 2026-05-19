@@ -1,0 +1,77 @@
+/* Styles partagés pour les pages Login et Register */
+
+.auth-content {
+  --background: #0d0d0d;
+}
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.auth-logo {
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+.auth-logo-text {
+  font-size: 40px;
+  font-weight: 800;
+  color: #FFD60A;
+  letter-spacing: -1px;
+}
+
+.auth-logo-sub {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-input {
+  --background: #1a1a1a;
+  --color: #fff;
+  --placeholder-color: #666;
+  --padding-start: 16px;
+  --padding-end: 16px;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+}
+
+.auth-btn {
+  --background: #FFD60A;
+  --color: #000;
+  --border-radius: 12px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.auth-error {
+  color: #ff4444;
+  font-size: 13px;
+  margin: 0;
+  text-align: center;
+}
+
+.auth-link {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.auth-link ion-router-link,
+.auth-link a {
+  color: #FFD60A;
+  font-weight: 600;
+}
