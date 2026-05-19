@@ -7,8 +7,6 @@ Snapshoot est une application mobile sociale permettant de :
 - Publier des **stories** (photos avec légende, durée 24h) visibles selon la localisation GPS
 - Découvrir des utilisateurs à proximité
 
-Cible : 16–35 ans. Comparable à Snapchat / BeReal.
-
 ---
 
 ## Architecture
@@ -122,4 +120,3 @@ Les utilisateurs ont des conversations, groupes et stories pré-remplies au dém
 | GPS | Capacitor Geolocation | API native sur Android, fallback browser |
 | Médias | FileReader → base64 | Pas besoin de serveur de stockage |
 | Distance | Algorithme Haversine | Calcul précis de distance GPS en km |
-| Temps réel | Polling 2s | Simple et efficace pour une démo |
